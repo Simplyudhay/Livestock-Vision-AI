@@ -1,6 +1,6 @@
 # Livestock Vision AI
 An AI-powered web application for real-time image-based classification of **Cattle** and **Buffaloes** using deep learning in the browser.
-![Livestock Vision AI](livestock-vision.vercel.app)
+[Livestock Vision AI] (livestock-vision.vercel.app)
 ## Overview
 Livestock Vision AI helps farmers, veterinarians, and agricultural researchers identify cattle and buffalo breeds from photos instantly. The app runs entirely in the browser — no backend server or API keys required — using TensorFlow.js and a pre-trained MobileNet V2 model adapted for livestock classification.
 ## Features
